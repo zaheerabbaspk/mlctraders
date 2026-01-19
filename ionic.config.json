@@ -1,0 +1,7 @@
+{
+  "name": "mlctraders",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
